@@ -8,3 +8,5 @@ will be placed beneath the back seats.
 desires - a kill switch for both Arduinos so the power can be cut to the light sources independently of each other.
 
 current problems - waiting for parts to arrive. Power shortage (dealt with by getting a double USB plug car charger to power both Arduinos) [ secondary problem there will be no place to charge my phone).
+
+What is done ( the RBG LED strip has been programmed  to have two different strips producing light differently based on the input sound)
